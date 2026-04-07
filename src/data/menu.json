@@ -1,0 +1,124 @@
+{
+  "restaurant": {
+    "id": "store_1",
+    "name": "Papa's Pizza",
+    "logo": "logo_papa",
+    "cover": "cover_pizza",
+    "tags": ["Pizza", "Pasta", "Drinks"],
+    "rating": 5,
+    "reviewCount": 358,
+    "status": "Open",
+    "deliveryTime": "25 mins"
+  },
+  "categories": [
+    { "id": "pizza", "name": "Pizza" },
+    { "id": "pasta", "name": "Pasta" },
+    { "id": "drinks", "name": "Drinks" },
+    { "id": "burgers", "name": "Burgers" },
+    { "id": "chicken", "name": "Chicken" }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "categoryId": "pizza",
+      "name": "Italian Supreme",
+      "imageKey": "italian_supreme",
+      "description": "Pizza Sauce, Tomato, Green Pepper, Black Olives, Beef Pepperoni, Parsley, Sun Dried Tomato, Mozzarella Cheese",
+      "sizes": [
+        { "id": "s1", "name": "Small 9.5\"", "price": 10.99, "isDefault": false },
+        { "id": "s2", "name": "Medium 11.5\"", "price": 15.99, "isDefault": false },
+        { "id": "s3", "name": "Large 13.5\"", "price": 19.99, "isDefault": true }
+      ],
+      "addOns": [
+        { "id": "a1", "name": "Extra Cheese", "price": 1.0 },
+        { "id": "a2", "name": "Chicken", "price": 1.0 },
+        { "id": "a3", "name": "Mushroom", "price": 1.5 }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoryId": "pizza",
+      "name": "Kimchi BBQ Chicken",
+      "imageKey": "kimchi_bbq_chicken",
+      "description": "Kimchi, BBQ Chicken, Mozzarella Cheese",
+      "sizes": [
+        { "id": "s1", "name": "Small 9.5\"", "price": 9.99, "isDefault": true },
+        { "id": "s2", "name": "Medium 11.5\"", "price": 14.99, "isDefault": false },
+        { "id": "s3", "name": "Large 13.5\"", "price": 19.99, "isDefault": false }
+      ],
+      "addOns": [
+        { "id": "a1", "name": "Extra Cheese", "price": 1.0 },
+        { "id": "a2", "name": "Chicken", "price": 1.0 }
+      ]
+    },
+    {
+      "id": "p3",
+      "categoryId": "pizza",
+      "name": "Peri-Peri",
+      "imageKey": "peri_peri",
+      "description": "Peri-peri chicken, onion, mozzarella cheese",
+      "sizes": [
+        { "id": "s1", "name": "Small 9.5\"", "price": 10.99, "isDefault": true },
+        { "id": "s2", "name": "Medium 11.5\"", "price": 15.99, "isDefault": false },
+        { "id": "s3", "name": "Large 13.5\"", "price": 19.99, "isDefault": false }
+      ],
+      "addOns": [
+        { "id": "a1", "name": "Extra Cheese", "price": 1.0 },
+        { "id": "a2", "name": "Chicken", "price": 1.0 }
+      ]
+    },
+    {
+      "id": "p4",
+      "categoryId": "pasta",
+      "name": "Seafood Pasta",
+      "imageKey": "italian_supreme",
+      "description": "Creamy pasta with shrimp, herbs and cheese",
+      "sizes": [
+        { "id": "s1", "name": "Regular", "price": 12.99, "isDefault": true }
+      ],
+      "addOns": [
+        { "id": "a1", "name": "Extra Cheese", "price": 1.0 }
+      ]
+    },
+    {
+      "id": "p5",
+      "categoryId": "drinks",
+      "name": "Coca Cola",
+      "imageKey": "coca_cola",
+      "description": "Cold drink",
+      "sizes": [
+        { "id": "s1", "name": "Can", "price": 1.99, "isDefault": true },
+        { "id": "s2", "name": "Bottle", "price": 2.99, "isDefault": false }
+      ],
+      "addOns": []
+    },
+    {
+      "id": "p6",
+      "categoryId": "burgers",
+      "name": "Cheese Burger",
+      "imageKey": "peri_peri",
+      "description": "Beef burger, lettuce, tomato and cheese",
+      "sizes": [
+        { "id": "s1", "name": "Standard", "price": 8.99, "isDefault": true }
+      ],
+      "addOns": [
+        { "id": "a1", "name": "Extra Cheese", "price": 1.0 },
+        { "id": "a2", "name": "Bacon", "price": 1.5 }
+      ]
+    },
+    {
+      "id": "p7",
+      "categoryId": "chicken",
+      "name": "Fried Chicken",
+      "imageKey": "kimchi_bbq_chicken",
+      "description": "Crispy fried chicken served hot",
+      "sizes": [
+        { "id": "s1", "name": "2 Pieces", "price": 5.99, "isDefault": true },
+        { "id": "s2", "name": "4 Pieces", "price": 10.99, "isDefault": false }
+      ],
+      "addOns": [
+        { "id": "a1", "name": "Spicy Sauce", "price": 0.5 }
+      ]
+    }
+  ]
+}
